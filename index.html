@@ -155,7 +155,7 @@
 </head>
 <body class="has-topbar">
     <!-- Barra Superior de Cuenta Regresiva -->
-    <aside class="countdown-topbar" id="topbarCountdown" aria-label="Aviso de lanzamiento">
+    <aside class="countdown-topbar" id="topbarCountdown" aria-label="Aviso de envío gratis">
         <div class="topbar-marquee-track" id="topbarTrack"></div>
     </aside>
     <!-- Navbar -->
@@ -274,7 +274,7 @@
         function buildMarqueeContent(digitsText) {
             if (!marqueeTrack) return;
             const singleItem = isLaunched
-                ? `<span class="marquee-item"><span>🎉 ¡EL CALENDARIO 2027 YA ESTÁ DISPONIBLE!</span><span class="marquee-sep">✦</span></span>`
+                ? `<span class="marquee-item"><span>🎉 ¡ENVÍO GRATIS A TODA ESPAÑA!</span><span class="marquee-sep">✦</span></span>`
                 : `<span class="marquee-item"><span>${launchMessageText}</span><span class="topbar-digits">${digitsText}</span><span class="marquee-sep">✦</span></span>`;
             
             const half = singleItem.repeat(6);
